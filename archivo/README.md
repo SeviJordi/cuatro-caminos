@@ -6,10 +6,10 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 
 | Carpeta | Archivos | Qué es |
 |---|---|---|
-| [`1-documentos-clave`](1-documentos-clave) | 19 | Lo importante: las páginas y recortes que cita el libro o que apoyan una hipótesis |
-| [`2-gaceta-de-madrid-textos`](2-gaceta-de-madrid-textos) | 2031 | Texto de los anexos de la *Gaceta de Madrid* (el BOE de entonces), sobre todo de 1931 a 1936 |
+| [`1-documentos-clave`](1-documentos-clave) | 21 | Lo importante: las páginas y recortes que cita el libro o que apoyan una hipótesis |
+| [`2-gaceta-de-madrid-textos`](2-gaceta-de-madrid-textos) | 2492 | Texto de los anexos de la *Gaceta de Madrid* (el BOE de entonces), sobre todo de 1931 a 1936 |
 | [`3-registro-de-exportadores`](3-registro-de-exportadores) | 228 | Páginas del registro oficial de exportadores, 1933-1936, y su texto |
-| [`4-periodicos-valencianos-textos`](4-periodicos-valencianos-textos) | 414 | Texto del *Diario de Valencia* y *La Correspondencia de Valencia*, 1903-1933 |
+| [`4-periodicos-valencianos-textos`](4-periodicos-valencianos-textos) | 622 | Texto del *Diario de Valencia* y *La Correspondencia de Valencia*, 1903-1933 |
 | [`5-guia-telefonica-1932-textos`](5-guia-telefonica-1932-textos) | 7 | Texto de una guía telefónica de Valencia de los años treinta |
 
 - **[INDICE.csv](INDICE.csv)** dice, archivo por archivo, qué es y de qué página salió, cuando se sabe.
@@ -21,6 +21,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 |---|---|
 | [1892-01-10](1-documentos-clave/1892-01-10_gaceta_manuel-sevilla-prospero.pdf) | Manuel Sevilla Próspero, marinero de Estepona. Parentesco sin demostrar |
 | [1908-01-29](1-documentos-clave/1908-01-29_gaceta_mozos-estepona.pdf) | Mozos de Estepona: José Sevilla Benítez. Parentesco sin demostrar |
+| [1909-05-10](1-documentos-clave/1909-05-10_correspondencia-valencia_manta-de-un-cochero.jpg) | La manta de un cochero: Juan Bautista Martorell Tronchoni. Parentesco sin demostrar |
 | [1910-02-28](1-documentos-clave/1910-02-28_gaceta_mozos-estepona_p466.pdf) | Mozos de Estepona: Lucas Sevilla Sánchez. Parentesco sin demostrar |
 | [1911-08-05](1-documentos-clave/1911-08-05_correspondencia-valencia_derrumbe-castillo-bunol.png) | El derrumbe del castillo de Buñol. La Correspondencia de Valencia |
 | [1911-08-07](1-documentos-clave/1911-08-07_correspondencia-valencia_roman-galarza.png) | La muerte de Román Galarza. La Correspondencia de Valencia |
@@ -32,6 +33,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 | [1919-08-29](1-documentos-clave/1919-08-29_correspondencia-valencia_aspirantes-a-juez.png) | Los aspirantes a juez municipal de Picassent |
 | [1923-10-12](1-documentos-clave/1923-10-12_diario-valencia_incendio-picassent.png) | El incendio de la era en Picassent |
 | [1927-09-14](1-documentos-clave/1927-09-14_correspondencia-valencia_bandera-banda-picassent.jpg) | La bandera de la Banda de Picassent |
+| [1930-06-19](1-documentos-clave/1930-06-19_correspondencia-valencia_fiscal-vicente-laza-albert.jpg) | Vicente Laza Albert, fiscal municipal de Picassent. Parentesco sin demostrar |
 | [Años 30](1-documentos-clave/1932_guia-telefonica-valencia_p131.png) | Guía telefónica de Valencia, página 131: Fortuny en Picassent |
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-casimiro-marzo_p627.pdf) | Solicitud denegada a Casimiro Marzo, Buñol |
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-solicitudes-denegadas_p616.pdf) | Solicitudes denegadas para cultivar tabaco: encabezamiento |
@@ -52,7 +54,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 |---|---|---|---|
 | Certificados de nacimiento y sus lecturas | 18 | Son documentos privados con datos de familiares | No se publican, ni siquiera censurados |
 | Padrón de Marbella de 1945 | 234 | Direcciones y datos de miles de personas ajenas a la familia; algunas pueden vivir. No apareció nadie de los nuestros | [Archivo de Marbella](https://archivo.marbella.es) |
-| Fichas del índice parroquial de Valencia | 1200 | Es la base de datos de otra entidad. De ahí salen los antepasados de Buñol | [arxparrvalencia.org](https://arxparrvalencia.org) |
+| Fichas del índice parroquial de Valencia | 1212 | Es la base de datos de otra entidad. De ahí salen los antepasados de Buñol | [arxparrvalencia.org](https://arxparrvalencia.org) |
 | Índice de nacimientos de Estepona | 98 | Es la base de datos de otra entidad, hecha por voluntarios | [FHD Genealogías y Proyectos](https://www.fhdgenealogiasyproyectos.es) |
 | Libros de fiestas de Picassent, libros y tesis | 45 | Tienen derechos de autor | Están citados en las notas del libro |
 | Webs y PDF consultados | 846 | Son de sus autores | Enlaces en `NO-COMPARTIDOS.csv` y en las notas del libro |

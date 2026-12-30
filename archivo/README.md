@@ -1,3 +1,5 @@
+<p align="center"><img src="../imagenes/cifras.png" alt="Las cifras de la investigación" width="100%"></p>
+
 # El archivo
 
 Aquí están las fuentes de la investigación que se pueden compartir. Son periódicos antiguos, publicaciones oficiales y una guía telefónica. Lo que no se puede publicar no está, pero se nombra y se explica más abajo.
@@ -73,3 +75,7 @@ En la noticia del incendio de 1923 se ha tapado el nombre de un niño de nueve a
 - **Periódicos y guía telefónica:** copias digitales publicadas en [Internet Archive](https://archive.org).
 
 Los originales son de las instituciones que los conservan. Si algo no debería estar aquí, se retirará.
+
+<p align="center"><img src="../imagenes/pie.png" alt="" width="100%"></p>
+
+[← Volver al principio](../README.md)

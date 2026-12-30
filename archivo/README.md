@@ -8,8 +8,8 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 
 | Carpeta | Archivos | Qué es |
 |---|---|---|
-| [`1-documentos-clave`](1-documentos-clave) | 21 | Lo importante: las páginas y recortes que cita el libro o que apoyan una hipótesis |
-| [`2-gaceta-de-madrid-textos`](2-gaceta-de-madrid-textos) | 2492 | Texto de los anexos de la *Gaceta de Madrid* (el BOE de entonces), sobre todo de 1931 a 1936 |
+| [`1-documentos-clave`](1-documentos-clave) | 19 | Lo importante: las páginas y recortes que cita el libro o que apoyan una hipótesis |
+| [`2-gaceta-de-madrid-textos`](2-gaceta-de-madrid-textos) | 2631 | Texto de los anexos de la *Gaceta de Madrid* (el BOE de entonces), sobre todo de 1931 a 1936 |
 | [`3-registro-de-exportadores`](3-registro-de-exportadores) | 228 | Páginas del registro oficial de exportadores, 1933-1936, y su texto |
 | [`4-periodicos-valencianos-textos`](4-periodicos-valencianos-textos) | 622 | Texto del *Diario de Valencia* y *La Correspondencia de Valencia*, 1903-1933 |
 | [`5-guia-telefonica-1932-textos`](5-guia-telefonica-1932-textos) | 7 | Texto de una guía telefónica de Valencia de los años treinta |
@@ -30,8 +30,8 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 | [1912-01-24](1-documentos-clave/1912-01-24_gaceta_mozos-manilva_p146.pdf) | Mozos de Manilva |
 | [1912-11-03](1-documentos-clave/1912-11-03_diario-valencia_esquela-salvador-laza.pdf) | Esquela de Salvador Laza Hernández, Picassent |
 | [1914-01-26](1-documentos-clave/1914-01-26_gaceta_mozos-manilva_p183.pdf) | Mozos de Manilva |
-| [1914-08-23](1-documentos-clave/1914-08-23_gaceta_baeza-fernandez-manilva.pdf) | Antonio Baeza Fernández, de Manilva. Parentesco sin demostrar |
 | [1915-01-25](1-documentos-clave/1915-01-25_gaceta_mozos-manilva_p177.pdf) | Mozos de Manilva |
+| [1915-02-16](1-documentos-clave/1915-02-16_gaceta_salvador-ruiz-duran-gibraleon.pdf) | Mozos de Gibraleón, Huelva: Salvador Ruiz Durán. Parentesco sin demostrar |
 | [1919-08-29](1-documentos-clave/1919-08-29_correspondencia-valencia_aspirantes-a-juez.png) | Los aspirantes a juez municipal de Picassent |
 | [1923-10-12](1-documentos-clave/1923-10-12_diario-valencia_incendio-picassent.png) | El incendio de la era en Picassent |
 | [1927-09-14](1-documentos-clave/1927-09-14_correspondencia-valencia_bandera-banda-picassent.jpg) | La bandera de la Banda de Picassent |
@@ -39,9 +39,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 | [Años 30](1-documentos-clave/1932_guia-telefonica-valencia_p131.png) | Guía telefónica de Valencia, página 131: Fortuny en Picassent |
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-casimiro-marzo_p627.pdf) | Solicitud denegada a Casimiro Marzo, Buñol |
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-solicitudes-denegadas_p616.pdf) | Solicitudes denegadas para cultivar tabaco: encabezamiento |
-| [1935-03-17](1-documentos-clave/1935-03-17_gaceta_salvador-ruiz-baeza.pdf) | Salvador Ruiz Baeza, de Manilva. No era el bisabuelo |
 | [1936-03-11](1-documentos-clave/1936-03-11_gaceta_tabaco-marzo-bunol_p249.pdf) | Permisos para cultivar tabaco en Buñol |
-| [1941-12-16](1-documentos-clave/1941-12-16_boe_salvador-ruiz-baeza.pdf) | Libertad condicional de Salvador Ruiz Baeza. No era el bisabuelo |
 
 ## Antes de usarlos
 
@@ -57,13 +55,14 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 | Certificados de nacimiento y sus lecturas | 18 | Son documentos privados con datos de familiares | No se publican, ni siquiera censurados |
 | Padrón de Marbella de 1945 | 234 | Direcciones y datos de miles de personas ajenas a la familia; algunas pueden vivir. No apareció nadie de los nuestros | [Archivo de Marbella](https://archivo.marbella.es) |
 | Fichas del índice parroquial de Valencia | 1212 | Es la base de datos de otra entidad. De ahí salen los antepasados de Buñol | [arxparrvalencia.org](https://arxparrvalencia.org) |
-| Índice de nacimientos de Estepona | 98 | Es la base de datos de otra entidad, hecha por voluntarios | [FHD Genealogías y Proyectos](https://www.fhdgenealogiasyproyectos.es) |
+| Índice de nacimientos de Estepona | 106 | Es la base de datos de otra entidad, hecha por voluntarios | [FHD Genealogías y Proyectos](https://www.fhdgenealogiasyproyectos.es) |
 | Libros de fiestas de Picassent, libros y tesis | 45 | Tienen derechos de autor | Están citados en las notas del libro |
-| Webs y PDF consultados | 846 | Son de sus autores | Enlaces en `NO-COMPARTIDOS.csv` y en las notas del libro |
+| Webs y PDF consultados | 989 | Son de sus autores | Enlaces en `NO-COMPARTIDOS.csv` y en las notas del libro |
 | Captura de un árbol de MyHeritage | 1 | Es el trabajo de otra persona | – |
-| Otras páginas de archivos | 2 | Son de sus autores | Archivo Histórico Provincial de Cádiz e inventario de archivos parroquiales de l’Horta |
+| Otras páginas de archivos | 3 | Son de sus autores | Archivo Histórico Provincial de Cádiz e inventarios de los archivos parroquiales de l’Horta y del municipal de Gibraleón |
+| Padrones de Huelva | 9 | Las condiciones de FamilySearch solo permiten el uso personal | [familysearch.org](https://www.familysearch.org) |
 | Resultados de búsqueda que no sirvieron | 210 | Aparecieron por coincidencia de palabras y no tratan de la familia; algunos tienen derechos | [archive.org](https://archive.org) |
-| Copias de trabajo | 159 | Recortes y pruebas intermedias | Lo útil está en `1-documentos-clave` |
+| Copias de trabajo | 177 | Recortes y pruebas intermedias | Lo útil está en `1-documentos-clave` |
 
 Tampoco están los correos ni las notas personales de la investigación.
 

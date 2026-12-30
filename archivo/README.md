@@ -50,7 +50,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 
 | Qué | Archivos | Por qué | Dónde verlo |
 |---|---|---|---|
-| Certificados de nacimiento y sus lecturas | 17 | Son documentos privados con datos de familiares | No se publican, ni siquiera censurados |
+| Certificados de nacimiento y sus lecturas | 18 | Son documentos privados con datos de familiares | No se publican, ni siquiera censurados |
 | Padrón de Marbella de 1945 | 234 | Direcciones y datos de miles de personas ajenas a la familia; algunas pueden vivir. No apareció nadie de los nuestros | [Archivo de Marbella](https://archivo.marbella.es) |
 | Fichas del índice parroquial de Valencia | 1200 | Es la base de datos de otra entidad. De ahí salen los antepasados de Buñol | [arxparrvalencia.org](https://arxparrvalencia.org) |
 | Índice de nacimientos de Estepona | 98 | Es la base de datos de otra entidad, hecha por voluntarios | [FHD Genealogías y Proyectos](https://www.fhdgenealogiasyproyectos.es) |

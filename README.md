@@ -67,6 +67,12 @@ Llamarse igual que un antepasado no significa serlo. En los índices, «parentes
 
 > Un nombre, una foto o un papel guardado en un cajón pueden resolver lo que no han resuelto miles de páginas. Si tienes algo, díselo a Jordi.
 
+## Licencia
+
+[![CC BY-NC-ND 4.0](https://img.shields.io/badge/textos_y_dibujos-CC_BY--NC--ND_4.0-a4532f?labelColor=4a3320)](LICENSE.md)
+
+Los textos y dibujos de esta página se pueden compartir citando a Jordi, sin ganar dinero con ellos y sin cambiarlos. **El libro es solo para la familia**, y los documentos históricos son de sus dueños. Los detalles, en la [licencia](LICENSE.md).
+
 <p align="center">
   <img src="imagenes/pie.png" alt="" width="100%">
   <br>

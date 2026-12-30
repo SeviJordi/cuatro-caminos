@@ -39,9 +39,9 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 | [Años 30](1-documentos-clave/1932_guia-telefonica-valencia_p131.png) | Guía telefónica de Valencia, página 131: Fortuny en Picassent |
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-casimiro-marzo_p627.pdf) | Solicitud denegada a Casimiro Marzo, Buñol |
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-solicitudes-denegadas_p616.pdf) | Solicitudes denegadas para cultivar tabaco: encabezamiento |
-| [1935-03-17](1-documentos-clave/1935-03-17_gaceta_salvador-ruiz-baeza.pdf) | Salvador Ruiz Baeza, de Manilva. Parentesco sin demostrar |
+| [1935-03-17](1-documentos-clave/1935-03-17_gaceta_salvador-ruiz-baeza.pdf) | Salvador Ruiz Baeza, de Manilva. No era el bisabuelo |
 | [1936-03-11](1-documentos-clave/1936-03-11_gaceta_tabaco-marzo-bunol_p249.pdf) | Permisos para cultivar tabaco en Buñol |
-| [1941-12-16](1-documentos-clave/1941-12-16_boe_salvador-ruiz-baeza.pdf) | Libertad condicional de Salvador Ruiz Baeza. Parentesco sin demostrar |
+| [1941-12-16](1-documentos-clave/1941-12-16_boe_salvador-ruiz-baeza.pdf) | Libertad condicional de Salvador Ruiz Baeza. No era el bisabuelo |
 
 ## Antes de usarlos
 

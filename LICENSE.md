@@ -15,9 +15,9 @@ Se pueden copiar y compartir si se cumplen estas condiciones:
 Resumen: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
 Texto legal, que es el que vale: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es
 
-## 2. El libro
+## 2. Los libros
 
-`libro/cuatro-caminos.pdf` es © 2026 Jordi Sevilla Fortuny. **Todos los derechos reservados.** No está incluido en la licencia anterior, porque habla de personas de la familia.
+`libro/cuatro-caminos.pdf` y `libro/dos-caminos.pdf` son © 2026 Jordi Sevilla Fortuny. **Todos los derechos reservados.** No están incluidos en la licencia anterior, porque hablan de personas de la familia.
 
 La familia puede descargarlo, imprimirlo y guardarlo. Para publicarlo o compartirlo fuera de ella, hay que pedir permiso a Jordi.
 

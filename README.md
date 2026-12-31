@@ -5,7 +5,7 @@
 <h3 align="center">Cuatro pueblos, cuatro abuelos y una sola familia</h3>
 
 <p align="center">
-  <a href="libro"><b>📖 El libro</b></a> &nbsp;·&nbsp;
+  <a href="libro"><b>📖 Los libros</b></a> &nbsp;·&nbsp;
   <a href="archivo"><b>🗂️ El archivo</b></a> &nbsp;·&nbsp;
   <a href="archivo/1-documentos-clave"><b>📰 Los documentos clave</b></a>
 </p>
@@ -13,6 +13,15 @@
 Jordi Sevilla Fortuny empezó este libro con cuatro nombres y cuatro pueblos. Quería saber quién había antes, y regalárselo a sus padres.
 
 Buscó en periódicos viejos, registros parroquiales, guías de teléfonos y Gacetas del Estado. Encontró un burro, un incendio, un aspirante a juez y muchas plantas de tabaco. También preguntas sin respuesta, que se han quedado esperando a quien quiera seguir.
+
+## Hay dos libros
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="libro"><img src="imagenes/cubierta-cuatro-caminos.png" alt="Cubierta de Cuatro caminos" width="70%"></a><br><b>Cuatro caminos</b><br>Historia de la familia Sevilla Fortuny. Los cuatro pueblos, para sus padres. 128 páginas.</td>
+    <td width="50%" valign="top" align="center"><a href="libro"><img src="imagenes/cubierta-dos-caminos.png" alt="Cubierta de Dos caminos" width="70%"></a><br><b>Dos caminos</b><br>Historia de la familia Fortuny Marzo. Buñol y Picassent, contados para sus tías. 78 páginas.</td>
+  </tr>
+</table>
 
 ## Los cuatro caminos
 
@@ -50,7 +59,7 @@ Toca un recorte para ver el original. Que alguien salga aquí no quiere decir qu
 
 | | Carpeta | Contenido |
 |:-:|---|---|
-| 📖 | [**`libro`**](libro) | El libro en PDF. Está cerrado con una clave, porque habla de la familia |
+| 📖 | [**`libro`**](libro) | Los dos libros en PDF. Cada uno está cerrado con su propia clave, porque hablan de la familia |
 | 🗂️ | [**`archivo`**](archivo) | Las fuentes que se pueden compartir, y la lista de las que no |
 
 ## Cómo leer los datos
@@ -71,7 +80,7 @@ Llamarse igual que un antepasado no significa serlo. En los índices, «parentes
 
 [![CC BY-NC-ND 4.0](https://img.shields.io/badge/textos_y_dibujos-CC_BY--NC--ND_4.0-a4532f?labelColor=4a3320)](LICENSE.md)
 
-Los textos y dibujos de esta página se pueden compartir citando a Jordi, sin ganar dinero con ellos y sin cambiarlos. **El libro es solo para la familia**, y los documentos históricos son de sus dueños. Los detalles, en la [licencia](LICENSE.md).
+Los textos y dibujos de esta página se pueden compartir citando a Jordi, sin ganar dinero con ellos y sin cambiarlos. **Los libros son solo para la familia**, y los documentos históricos son de sus dueños. Los detalles, en la [licencia](LICENSE.md).
 
 <p align="center">
   <img src="imagenes/pie.png" alt="" width="100%">

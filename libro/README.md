@@ -2,7 +2,7 @@
 
 # El libro
 
-<h3 align="center"><a href="cuatro-caminos.pdf">📖 Descargar «Cuatro caminos» (PDF)</a></h3>
+<h3 align="center"><a href="cuatro-caminos.pdf?raw=true">📖 Descargar «Cuatro caminos» (PDF)</a></h3>
 
 > 🔑 **Está cerrado con una clave**, porque habla de personas de la familia. La encontrarás en el libro impreso, al final de las notas. Si no lo tienes a mano, pídesela a Jordi.
 

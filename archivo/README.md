@@ -8,7 +8,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 
 | Carpeta | Archivos | Qué es |
 |---|---|---|
-| [`1-documentos-clave`](1-documentos-clave) | 19 | Lo importante: las páginas y recortes que cita el libro o que apoyan una hipótesis |
+| [`1-documentos-clave`](1-documentos-clave) | 20 | Lo importante: las páginas y recortes que cita el libro o que apoyan una hipótesis |
 | [`2-gaceta-de-madrid-textos`](2-gaceta-de-madrid-textos) | 2631 | Texto de los anexos de la *Gaceta de Madrid* (el BOE de entonces), sobre todo de 1931 a 1936 |
 | [`3-registro-de-exportadores`](3-registro-de-exportadores) | 228 | Páginas del registro oficial de exportadores, 1933-1936, y su texto |
 | [`4-periodicos-valencianos-textos`](4-periodicos-valencianos-textos) | 622 | Texto del *Diario de Valencia* y *La Correspondencia de Valencia*, 1903-1933 |
@@ -40,6 +40,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-casimiro-marzo_p627.pdf) | Solicitud denegada a Casimiro Marzo, Buñol |
 | [1934-07-24](1-documentos-clave/1934-07-24_gaceta_tabaco-solicitudes-denegadas_p616.pdf) | Solicitudes denegadas para cultivar tabaco: encabezamiento |
 | [1936-03-11](1-documentos-clave/1936-03-11_gaceta_tabaco-marzo-bunol_p249.pdf) | Permisos para cultivar tabaco en Buñol |
+| [1957-07-24](1-documentos-clave/1957-07-24_lista-pasajeros-santos_mariano-sevilla-munoz.pdf) | Lista de pasajeros del «Cabo de Buena Esperanza», Santos, Brasil: Mariano Sevilla Muñoz, línea 156 |
 
 ## Antes de usarlos
 
@@ -71,6 +72,7 @@ En la noticia del incendio de 1923 se ha tapado el nombre de un niño de nueve a
 ## De dónde sale cada cosa
 
 - ***Gaceta de Madrid* y BOE:** Agencia Estatal Boletín Oficial del Estado, [boe.es](https://www.boe.es).
+- **Lista de pasajeros:** Arquivo Público do Estado de São Paulo, BR_APESP_MI_LP_120374, hoja 13 de 18. La lista entera se puede ver en [su buscador](https://web.arquivoestado.sp.gov.br/web/acervo/solicitacao_certidoes/lista_passageiros_pesquisa).
 - **Periódicos y guía telefónica:** copias digitales publicadas en [Internet Archive](https://archive.org).
 
 Los originales son de las instituciones que los conservan. Si algo no debería estar aquí, se retirará.

@@ -55,7 +55,7 @@ Aquí están las fuentes de la investigación que se pueden compartir. Son peri�
 |---|---|---|---|
 | Certificados de nacimiento y sus lecturas | 18 | Son documentos privados con datos de familiares | No se publican, ni siquiera censurados |
 | Padrón de Marbella de 1945 | 234 | Direcciones y datos de miles de personas ajenas a la familia; algunas pueden vivir. No apareció nadie de los nuestros | [Archivo de Marbella](https://archivo.marbella.es) |
-| Fichas del índice parroquial de Valencia | 1212 | Es la base de datos de otra entidad. De ahí salen los antepasados de Buñol | [arxparrvalencia.org](https://arxparrvalencia.org) |
+| Fichas del índice parroquial de Valencia | 1214 | Es la base de datos de otra entidad. De ahí salen los antepasados de Buñol | [arxparrvalencia.org](https://arxparrvalencia.org) |
 | Índice de nacimientos de Estepona | 106 | Es la base de datos de otra entidad, hecha por voluntarios | [FHD Genealogías y Proyectos](https://www.fhdgenealogiasyproyectos.es) |
 | Libros de fiestas de Picassent, libros y tesis | 45 | Tienen derechos de autor | Están citados en las notas del libro |
 | Webs y PDF consultados | 989 | Son de sus autores | Enlaces en `NO-COMPARTIDOS.csv` y en las notas del libro |

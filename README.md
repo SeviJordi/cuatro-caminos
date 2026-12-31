@@ -28,7 +28,7 @@ Buscó en periódicos viejos, registros parroquiales, guías de teléfonos y Gac
 </table>
 
 <p align="center">
-  <img src="imagenes/cifras.png" alt="Lo que hay detrás: más de 6.500 archivos reunidos, más de 2.600 anexos de la Gaceta de Madrid, más de 600 periódicos valencianos, más de 1.000 consultas al índice parroquial, unas 2.300 hojas de un padrón de 1945, 1 semana de búsqueda, 128 páginas de libro y 185 notas con su fuente" width="100%">
+  <img src="imagenes/cifras.png" alt="Lo que hay detrás: más de 6.500 archivos reunidos, más de 2.600 anexos de la Gaceta de Madrid, más de 600 periódicos valencianos, más de 1.000 consultas al índice parroquial, unas 2.300 hojas de un padrón de 1945, 1 semana de búsqueda, 128 páginas de libro y 187 notas con su fuente" width="100%">
 </p>
 
 ## Cuatro recortes para empezar
